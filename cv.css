@@ -1,0 +1,153 @@
+body {
+  width: 40%;
+  height: auto;
+  margin-left: 30%;
+}
+
+#titrePage {
+  text-align: center;
+}
+
+header {
+  background-color: #77B5FE;
+}
+.sectionFlexbox {
+  display: flex;
+  align-items: flex-start;
+}
+
+article {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+img {
+  border-radius: 100%;
+  width: 200px;
+  height: 220px;
+  margin-left: 2.5%;
+  margin-top: 40%;
+}
+
+h3 {
+  font-family: sans-serif;
+  color: #eaaaa0;
+  font-weight: bolder;
+}
+
+
+.titreh3 {
+  margin-top: 5%;
+}
+
+#h3Article1 {
+  margin-top: 10%;
+}
+
+.article1 {
+  color: #fafafa;
+  font-style: italic;
+  font-size: 1rem;
+  margin-top: -5%;
+  margin-bottom: 8%;
+  text-align: center;
+}
+
+#article1 {
+  background-color: #919191;
+  width: 32%;
+
+}
+
+.contenuArticle2 {
+  margin-left: 2.5%;
+}
+
+
+#h1Article2 {
+  color: #eaaaa0;
+  font-weight: bolder;
+  font-size: 4rem;
+  font-family: sans-serif;
+  text-align: center;
+  padding-top: 2%;
+}
+
+.article2 {
+  width: 70%;
+}
+
+#developpeurWeb {
+  border-radius: 10px;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  margin-top: -5%;
+  margin-left: 3%;
+  margin-right: 3%;
+  background-color: #919191;
+  font-size: large;
+  font-weight: normal;
+  color: #fafafa;
+  letter-spacing: 15%;
+}
+
+#etudeEtFormation {
+  margin-top: 8%;
+}
+
+
+
+.table1, .article2, th, td {
+  text-align: center;
+
+}
+
+.table1, .table2 {
+  width: 94%;
+  margin-left: 3%;
+  font-size: 1rem;
+  font-style: italic;
+  color: #919191;
+}
+.td5, .td5p, .td6, .td6p, .td7, .td7p {
+  text-align: left;
+  font-weight: bold;
+}
+
+.td8p {
+  text-align: center;
+}
+
+
+.listePuce {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  font-weight: bold;
+  font-size: 1rem;
+  font-style: italic;
+  color: #919191;
+  margin-top: -2.5%;
+}
+
+
+.atoutsQualites {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  font-weight: bold;
+  font-size: 1rem;
+  font-style: italic;
+  color: #919191;
+}
+
+#listePuce2 {
+  margin-top: -0.5%;
+}
+
+footer {
+  background-color: #77B5FE;
+}
+
+
